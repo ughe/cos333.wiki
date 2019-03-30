@@ -7,3 +7,6 @@ Welcome to the cos333 wiki!
     - http://mern.io/
     - https://editorconfig.org
     - https://facebook.github.io/create-react-app/docs/deployment
+## March 30
+**Helpful link that explains Props and States**
+[https://codeburst.io/props-and-state-in-react-native-explained-in-simple-english-8ea73b1d224e](https://codeburst.io/props-and-state-in-react-native-explained-in-simple-english-8ea73b1d224e)
