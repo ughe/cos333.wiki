@@ -1,5 +1,8 @@
 Welcome to the cos333 wiki!
 
+react router really helpful:
+https://medium.com/dailyjs/stop-repeating-yourself-with-routes-links-and-location-parameter-parsing-in-your-react-app-a9ac317dfe1
+
 ## March 12
 
 - Setting up the repo (helpful links):
